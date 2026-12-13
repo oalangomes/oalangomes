@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Alan Gomes · Software Architect</title>
+  <desc id="desc">A dark navy profile banner with a cyan code-evidence node and green CI branches.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%">
+      <stop stop-color="#071225"/><stop offset="1" stop-color="#0e2a39"/>
+    </linearGradient>
+    <linearGradient id="trace" x2="100%" y2="0%">
+      <stop stop-color="#73c9ff"/><stop offset="1" stop-color="#85f5ba"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#84a1bc" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="958" height="258" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="958" height="258" rx="23" fill="url(#bg)" stroke="#365364" stroke-width="2"/>
+  <g clip-path="url(#clip)">
+    <path d="M573 1H959V259H511Z" fill="url(#grid)"/>
+    <path d="M552 258 624 0" fill="none" stroke="#5d8ca1" stroke-opacity=".3"/>
+    <path d="M369 225H508" stroke="url(#trace)" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="55" cy="52" r="4" fill="#87f4bf"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M644 137H695M763 137H804Q816 137 816 126V86H866M816 137H866M816 138V176Q816 188 830 188H866" stroke="url(#trace)" stroke-width="3"/>
+      <path d="M630 107H649M630 166H655M851 57H906M861 218H910" stroke="#a3bdd0" stroke-opacity=".35" stroke-width="2"/>
+      <rect x="695" y="103" width="68" height="68" rx="15" fill="#10283c" stroke="#90dffe" stroke-width="2"/>
+      <path d="m718 130-7 7 7 7m22-14 7 7-7 7m-8-18-6 22" stroke="#e4f6ff" stroke-width="2"/>
+      <rect x="866" y="74" width="24" height="24" rx="7" fill="#133435" stroke="#92f2bc" stroke-width="2"/>
+      <rect x="866" y="125" width="24" height="24" rx="7" fill="#133435" stroke="#92f2bc" stroke-width="2"/>
+      <rect x="866" y="176" width="24" height="24" rx="7" fill="#133435" stroke="#92f2bc" stroke-width="2"/>
+      <path d="m873 86 3 3 7-7m-10 55 3 3 7-7m-10 55 3 3 7-7" stroke="#c7fad9" stroke-width="1.8"/>
+    </g>
+    <circle cx="644" cy="137" r="7" fill="#0b1b2c" stroke="#73c9ff" stroke-width="2"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="70" y="57" font-size="17" font-weight="600" letter-spacing="3" fill="#9cecc7">SOFTWARE ARCHITECT</text>
+    <text x="49" y="139" font-size="78" font-weight="750" letter-spacing="-2.5" fill="#f3f9fd">Alan Gomes</text>
+    <text x="53" y="185" font-size="24" font-weight="500" fill="#bccee0">AI Engineering · Developer Tooling</text>
+    <text x="53" y="229" font-size="15" font-weight="600" letter-spacing="1.5" fill="#aed8ee">BUILD · MEASURE · LEARN · SHIP</text>
+  </g>
+</svg>

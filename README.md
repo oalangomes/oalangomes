@@ -1,24 +1,37 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Alan Gomes · Software Architect · AI Engineering · Developer Tooling" width="960">
+</p>
+
 <h1 align="center">Hi 👋, I'm Alan Gomes</h1>
 
 <p align="center">
-  <strong>Software Architect · AI Engineering · Developer Tooling</strong>
+  I build tools that help coding agents find verifiable evidence in code and engineering teams run reliable CI.
 </p>
 
 <p align="center">
-  I design and build software at the intersection of <strong>architecture, AI engineering, developer tooling, and context engineering</strong>.
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/oalangomes">LinkedIn</a> ·
   <a href="https://oalangomes.github.io/alan-portfolio/">Portfolio</a> ·
-  <a href="https://github.com/oalangomes/RunnerOps">RunnerOps</a>
+  <a href="https://linkedin.com/in/oalangomes">LinkedIn</a> ·
+  <a href="#-featured-projects">Projects</a>
 </p>
-
-<p align="center"><code>Build · Measure · Learn · Ship</code></p>
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
+
+### [FetchCore](https://github.com/oalangomes/fetchcore)
+
+<p align="center">
+  <a href="https://github.com/oalangomes/fetchcore">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oalangomes/fetchcore/master/assets/brand/lockup-horizontal-inverse.svg">
+      <img src="https://raw.githubusercontent.com/oalangomes/fetchcore/master/assets/brand/lockup-horizontal.svg" alt="FetchCore · Repositories into evidence" width="420">
+    </picture>
+  </a>
+</p>
+
+**Repository knowledge and retrieval for developer tools and coding agents.** FetchCore indexes code for lexical, dense and hybrid search. Results carry source and revision information so you can inspect the evidence. Available through a CLI, MCP and Python.
+
+[Architecture](https://github.com/oalangomes/fetchcore/blob/master/docs/architecture/overview.md) · [MCP guide](https://github.com/oalangomes/fetchcore/blob/master/docs/guides/mcp.md) · [Benchmarks](https://github.com/oalangomes/fetchcore/blob/master/docs/benchmarks/baseline-v1.md)
 
 ### [RunnerOps](https://github.com/oalangomes/RunnerOps)
 
@@ -28,45 +41,33 @@
   </a>
 </p>
 
-A lightweight Linux operations layer for **GitHub Actions self-hosted runners**, with `runnerctl` as its public CLI.
+**On-demand self-hosted GitHub Actions runners on Linux.** The `runnerctl` CLI brings together systemd-backed runner management, diagnostics and autoscaling policies.
 
-Built around **systemd**, on-demand execution, operational safety, diagnostics, CI feedback, governed autoscaling, and developer experience.
-
-[Repository](https://github.com/oalangomes/RunnerOps) · [Website](https://oalangomes.github.io/RunnerOps/) · [Latest release](https://github.com/oalangomes/RunnerOps/releases/latest)
+[Repository](https://github.com/oalangomes/RunnerOps) · [Documentation](https://oalangomes.github.io/RunnerOps/) · [Latest release](https://github.com/oalangomes/RunnerOps/releases/latest)
 
 ---
 
-## 🧭 Current focus
+## 🧭 What I'm working on
 
-I'm currently exploring:
+- **Context engineering:** give coding agents source evidence they can trace back to a file and revision.
+- **Evaluation:** compare retrieval approaches against reproducible benchmarks.
+- **Developer tooling:** make CI and local automation easier to operate and diagnose.
 
-- coding agents and context engineering;
-- code retrieval: lexical, dense, hybrid, and graph;
-- LLM / agent evaluation and reproducible benchmarks;
-- developer tooling, automation, and local AI.
+<details>
+<summary>🧪 Earlier experiments</summary>
 
-I like turning architectural ideas into things that can actually be **built, tested, measured, documented, and used**.
+- [retrievalgate](https://github.com/oalangomes/retrievalgate) turns retrieval expectations into regression checks for CI.
+- [benchpub](https://github.com/oalangomes/benchpub) publishes benchmark results alongside their supporting evidence.
 
----
-
-## 🧪 Labs & experiments
-
-Some ideas are public before they are products.
-
-[**benchpub**](https://github.com/oalangomes/benchpub) — publishing reproducible benchmark evidence.  
-[**retrievalgate**](https://github.com/oalangomes/retrievalgate) — regression testing for retrieval quality.
-
----
+</details>
 
 ## 🛠 Toolbox
 
 **Languages:** Python · TypeScript · Java · Bash  
 **Engineering:** Linux · Docker · GitHub Actions · CI/CD · APIs  
-**AI & Retrieval:** Solr · OpenSearch · Qdrant · LLM tooling · RAG / Retrieval
+**Search & AI:** Solr · OpenSearch · Qdrant · MCP
 
-Background in **enterprise software architecture, distributed systems, SAP Commerce, integrations, and product engineering**.
-
----
+My background is in enterprise software architecture, distributed systems and SAP Commerce integrations.
 
 ## Beyond code
 

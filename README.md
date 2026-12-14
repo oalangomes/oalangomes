@@ -22,10 +22,7 @@
 
 <p align="center">
   <a href="https://github.com/oalangomes/fetchcore">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oalangomes/fetchcore/master/assets/brand/lockup-horizontal-inverse.svg">
-      <img src="https://raw.githubusercontent.com/oalangomes/fetchcore/master/assets/brand/lockup-horizontal.svg" alt="FetchCore · Repositories into evidence" width="420">
-    </picture>
+    <img src="https://raw.githubusercontent.com/oalangomes/fetchcore/master/assets/launch/banner/hero-banner.png" alt="FetchCore — Repositories into evidence" width="700">
   </a>
 </p>
 

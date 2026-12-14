@@ -5,7 +5,11 @@
 <h1 align="center">Hi 👋, I'm Alan Gomes</h1>
 
 <p align="center">
-  I build tools that help coding agents find verifiable evidence in code and engineering teams run reliable CI.
+  I'm a software architect and hands-on engineer building developer tools at the intersection of AI engineering, context engineering and developer infrastructure.
+</p>
+
+<p align="center">
+  My background is in enterprise software architecture, distributed systems and SAP Commerce integrations. I turn architectural ideas into systems that can be built, tested, measured and used.
 </p>
 
 <p align="center">
@@ -26,9 +30,13 @@
   </a>
 </p>
 
-**Repository knowledge and retrieval for developer tools and coding agents.** FetchCore indexes code for lexical, dense and hybrid search. Results carry source and revision information so you can inspect the evidence. Available through a CLI, MCP and Python.
+**Backend-neutral repository knowledge and retrieval infrastructure.** FetchCore turns source repositories into structured, searchable and traceable technical evidence for coding agents and developer tools. Canonical knowledge is independent of lexical, vector and graph projections. Available through CLI, MCP and Python interfaces.
 
-[Architecture](https://github.com/oalangomes/fetchcore/blob/master/docs/architecture/overview.md) · [MCP guide](https://github.com/oalangomes/fetchcore/blob/master/docs/guides/mcp.md) · [Benchmarks](https://github.com/oalangomes/fetchcore/blob/master/docs/benchmarks/baseline-v1.md)
+**Status:** [Technical preview](https://github.com/oalangomes/fetchcore/blob/master/docs/release-policy.md).
+
+**Measured evidence:** In the frozen SQLite Vector v2 baseline (private corpus, K=20), lexical, dense and hybrid retrieval recovered **29/42, 35/42 and 38/42** reviewed evidence requirements, respectively. These are scoped results, not a claim of general superiority. [Qualification report](https://github.com/oalangomes/fetchcore/blob/2d661b86fdf0095104a4ea812f0b2acb5db331b4/benchmarks/sqlite-vector-feasibility/product-baseline.md).
+
+[Architecture](https://github.com/oalangomes/fetchcore/blob/master/docs/architecture/overview.md) · [MCP guide](https://github.com/oalangomes/fetchcore/blob/master/docs/guides/mcp.md) · [Benchmark methodology](https://github.com/oalangomes/fetchcore/blob/master/docs/benchmarks/baseline-v1.md)
 
 ### [RunnerOps](https://github.com/oalangomes/RunnerOps)
 
@@ -38,9 +46,11 @@
   </a>
 </p>
 
-**On-demand self-hosted GitHub Actions runners on Linux.** The `runnerctl` CLI brings together systemd-backed runner management, diagnostics and autoscaling policies.
+**Governed control plane for self-hosted GitHub Actions runners on Linux.** RunnerOps combines on-demand lifecycle management, capacity observability, deterministic autoscaling, opt-in ephemeral runners and operational safeguards through its public CLI, `runnerctl`.
 
-[Repository](https://github.com/oalangomes/RunnerOps) · [Documentation](https://oalangomes.github.io/RunnerOps/) · [Latest release](https://github.com/oalangomes/RunnerOps/releases/latest)
+**Operational evidence:** The [v0.7.0 release](https://github.com/oalangomes/RunnerOps/releases/tag/v0.7.0) was gated on hosted validation and real self-hosted dogfooding at the same integrated commit, with fingerprint-guarded policy updates and auditable recovery.
+
+[Documentation](https://oalangomes.github.io/RunnerOps/) · [Capability matrix](https://github.com/oalangomes/RunnerOps/blob/master/docs/capabilities.md) · [Latest release](https://github.com/oalangomes/RunnerOps/releases/latest)
 
 ---
 
@@ -63,8 +73,6 @@
 **Languages:** Python · TypeScript · Java · Bash  
 **Engineering:** Linux · Docker · GitHub Actions · CI/CD · APIs  
 **Search & AI:** Solr · OpenSearch · Qdrant · MCP
-
-My background is in enterprise software architecture, distributed systems and SAP Commerce integrations.
 
 ## Beyond code
 

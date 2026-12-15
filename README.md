@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Alan Gomes · Software Architect · AI Engineering & Open Source Developer Tools" width="960">
+  <img src="assets/profile-banner.svg" alt="Alan Gomes · Software Architect · AI Engineering &amp; Open Source Developer Tools" width="960">
 </p>
 
 <h1 align="center">Hi 👋, I'm Alan Gomes</h1>

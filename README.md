@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋, I'm Alan Gomes</h1>
 
 <p align="center">
-  **Software Architect | AI Engineering & Open Source Developer Tools**
+  <strong>Software Architect | AI Engineering & Open Source Developer Tools</strong>
 
   I build developer infrastructure at the intersection of software architecture, AI engineering, context engineering and code intelligence.
 </p>

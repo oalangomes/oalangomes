@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
-  <title id="title">Alan Gomes · Software Architect</title>
+  <title id="title">Alan Gomes · Software Architect · AI Engineering & Open Source Developer Tools</title>
   <desc id="desc">A dark navy profile banner with a cyan code-evidence node and green CI branches.</desc>
   <defs>
     <linearGradient id="bg" x2="100%" y2="100%">
@@ -34,7 +34,7 @@
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
     <text x="70" y="57" font-size="17" font-weight="600" letter-spacing="3" fill="#9cecc7">SOFTWARE ARCHITECT</text>
     <text x="49" y="139" font-size="78" font-weight="750" letter-spacing="-2.5" fill="#f3f9fd">Alan Gomes</text>
-    <text x="53" y="185" font-size="24" font-weight="500" fill="#bccee0">AI Engineering · Developer Tooling</text>
+    <text x="53" y="185" font-size="22" font-weight="500" fill="#bccee0">AI Engineering · Open Source Developer Tools</text>
     <text x="53" y="229" font-size="15" font-weight="600" letter-spacing="1.5" fill="#aed8ee">BUILD · MEASURE · LEARN · SHIP</text>
   </g>
 </svg>

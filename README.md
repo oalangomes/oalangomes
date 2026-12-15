@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Alan Gomes · Software Architect · AI Engineering · Developer Tooling" width="960">
+  <img src="assets/profile-banner.svg" alt="Alan Gomes · Software Architect · AI Engineering & Open Source Developer Tools" width="960">
 </p>
 
 <h1 align="center">Hi 👋, I'm Alan Gomes</h1>
 
 <p align="center">
-  I'm a software architect and hands-on engineer building developer tools at the intersection of AI engineering, context engineering and developer infrastructure.
+  **Software Architect | AI Engineering & Open Source Developer Tools**
+
+  I build developer infrastructure at the intersection of software architecture, AI engineering, context engineering and code intelligence.
 </p>
 
 <p align="center">
@@ -30,13 +32,15 @@
   </a>
 </p>
 
-**Backend-neutral repository knowledge and retrieval infrastructure.** FetchCore turns source repositories into structured, searchable and traceable technical evidence for coding agents and developer tools. Canonical knowledge is independent of lexical, vector and graph projections. Available through CLI, MCP and Python interfaces.
+**Code intelligence and repository knowledge infrastructure for AI-assisted software engineering.** FetchCore turns repositories into canonical, typed and traceable technical knowledge. It preserves repository identity, revision, path, span and checksums in evidence; lexical, vector and optional graph indexes are rebuildable projections. CLI, Python SDK and MCP expose bounded retrieval to coding agents and developer tools.
 
-**Status:** [Technical preview](https://github.com/oalangomes/fetchcore/blob/master/docs/release-policy.md).
+**Status:** [Public technical preview · v0.0.1](https://github.com/oalangomes/fetchcore/releases/tag/v0.0.1).
 
-**Measured evidence:** In the frozen SQLite Vector v2 baseline (private corpus, K=20), lexical, dense and hybrid retrieval recovered **29/42, 35/42 and 38/42** reviewed evidence requirements, respectively. These are scoped results, not a claim of general superiority. [Qualification report](https://github.com/oalangomes/fetchcore/blob/2d661b86fdf0095104a4ea812f0b2acb5db331b4/benchmarks/sqlite-vector-feasibility/product-baseline.md).
+**Existing scoped evaluation:** In the frozen SQLite Vector v2 baseline (private corpus, K=20), lexical, dense and hybrid retrieval recovered **29/42, 35/42 and 38/42** reviewed evidence requirements, respectively. These results describe that corpus and protocol only; they are not a general superiority, token-savings or task-success claim. [Qualification report](https://github.com/oalangomes/fetchcore/blob/2d661b86fdf0095104a4ea812f0b2acb5db331b4/benchmarks/sqlite-vector-feasibility/product-baseline.md).
 
-[Architecture](https://github.com/oalangomes/fetchcore/blob/master/docs/architecture/overview.md) · [MCP guide](https://github.com/oalangomes/fetchcore/blob/master/docs/guides/mcp.md) · [Benchmark methodology](https://github.com/oalangomes/fetchcore/blob/master/docs/benchmarks/baseline-v1.md)
+**Preview limits:** Structural coverage depends on available language extractors; SQLite is lexical by default; graph navigation is optional and backend-dependent. Retrieval returns candidates and evidence, not semantic truth, task satisfaction or execution authority.
+
+[Release v0.0.1](https://github.com/oalangomes/fetchcore/releases/tag/v0.0.1) · [Public demo](https://github.com/oalangomes/fetchcore/blob/master/docs/guides/public-demo-v0.0.1.md) · [Architecture](https://github.com/oalangomes/fetchcore/blob/master/docs/architecture/overview.md) · [Documentation](https://github.com/oalangomes/fetchcore/tree/master/docs) · [MCP guide](https://github.com/oalangomes/fetchcore/blob/master/docs/guides/mcp.md)
 
 ### [RunnerOps](https://github.com/oalangomes/RunnerOps)
 
@@ -70,9 +74,10 @@
 
 ## 🛠 Toolbox
 
+**Core areas:** Software Architecture · Context Engineering · Code Intelligence · Retrieval Systems · Open Source Developer Tooling  
 **Languages:** Python · TypeScript · Java · Bash  
 **Engineering:** Linux · Docker · GitHub Actions · CI/CD · APIs  
-**Search & AI:** Solr · OpenSearch · Qdrant · MCP
+**Search & AI:** MCP · Codex · LiteLLM · Solr · OpenSearch · Qdrant
 
 ## Beyond code
 
